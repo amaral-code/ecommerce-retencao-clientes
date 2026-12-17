@@ -1,0 +1,5 @@
+# arquivos locais do Tableau (o .twbx empacotado é a versão publicada)
+*.twb
+~*.twbr
+__pycache__/
+.ipynb_checkpoints/
