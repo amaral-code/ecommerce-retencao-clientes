@@ -2,7 +2,7 @@
 
 > **Pergunta de negócio:** a Loja Aurora cresce em número de clientes novos, mas quantos deles voltam a comprar? Quais canais trazem os clientes mais valiosos?
 
-🔗 **Dashboard interativo no Tableau Public:** _LINK_TABLEAU_
+🔗 **Dashboard interativo no Tableau Public:** https://public.tableau.com/app/profile/miguel.amaral4501/viz/LojaAuroraRetenodeclientes/Retenodeclientes
 
 ![Dashboard](images/dashboard.png)
 
